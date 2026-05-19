@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CartoonVerse AI</title>
+    <link rel="icon" type="image/png" href="/assets/chip.png">
+    <meta name="description" content="Explore Cartoon Universes with AI-Powered Search">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="particles" id="particles"></div>
+    
+    <nav class="navbar">
+        <div class="logo">
+            <img src="/assets/chip.png" alt="AI Icon" class="nav-icon">
+            CartoonVerse<span>AI</span>
+        </div>
+        <div class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#ai-search">AI Search</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="glow-text">Welcome to CartoonVerse AI</h1>
+            <p>Explore Cartoon Universes with AI-Powered Search</p>
+            <div class="hero-buttons">
+                <a href="#ai-search" class="btn btn-primary">Search Videos</a>
+                <a href="#features" class="btn btn-secondary">Explore Universe</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About CartoonVerse AI</h2>
+            <div class="about-content box-glow">
+                <p>CartoonVerse AI helps users discover cartoon videos, superhero universes, anime battles, and futuristic animated content using AI-powered search technology integrated with YouTube. Immerse yourself in a universe where finding your favorite episodes and epic moments is just a chat away.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">Features</h2>
+            <div class="grid">
+                <div class="feature-card box-glow">
+                    <h3>AI Cartoon Search</h3>
+                    <p>Conversational search to find exactly what you're looking for.</p>
+                </div>
+                <div class="feature-card box-glow">
+                    <h3>Anime & Superhero Videos</h3>
+                    <p>Curated content from the best action-packed universes.</p>
+                </div>
+                <div class="feature-card box-glow">
+                    <h3>Smart Recommendations</h3>
+                    <p>Get suggestions based on your search patterns and favorite genres.</p>
+                </div>
+                <div class="feature-card box-glow">
+                    <h3>YouTube Integration</h3>
+                    <p>Seamlessly watch YouTube videos without leaving the platform.</p>
+                </div>
+                <div class="feature-card box-glow">
+                    <h3>Trending Universes</h3>
+                    <p>Stay updated with the most popular cartoon content globally.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="ai-search" class="ai-search">
+        <div class="container">
+            <h2 class="section-title">AI Chatbot Search</h2>
+            <div class="chat-container box-glow">
+                <div class="chat-history" id="chatHistory">
+                    <div class="message ai-message">
+                        <div class="avatar">AI</div>
+                        <div class="text">Hello! I am CartoonVerse AI. Try searching for "Ben 10 universe", "Pokemon battles", "Doraemon gadgets", or "Naruto fights"!</div>
+                    </div>
+                </div>
+                <div class="chat-input-area">
+                    <input type="text" id="searchInput" placeholder="Ask AI for cartoon videos..." autocomplete="off">
+                    <button id="searchBtn" class="btn btn-primary">Send</button>
+                </div>
+            </div>
+            
+            <div class="results-section">
+                <div id="loading" class="loading hidden">
+                    <div class="spinner"></div>
+                    <p>Searching the universe...</p>
+                </div>
+                <div id="videoResults" class="video-grid">
+                    <!-- Dynamic video cards will appear here -->
+                </div>
+                <div id="loadMoreContainer" class="hidden" style="text-align: center; margin-top: 40px;">
+                    <button id="loadMoreBtn" class="btn btn-secondary">See More Videos</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="social-icons">
+                <a href="#">up</a>
+            </div>
+            <p>&copy; 2026 CartoonVerse AI. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script type="module" src="js/script.js"></script>
+</body>
+</html>
