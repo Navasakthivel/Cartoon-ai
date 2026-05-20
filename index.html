@@ -32,11 +32,20 @@
 
     <section id="home" class="hero">
         <div class="hero-content">
+            <div class="hero-badge">
+                ✨ AI-Powered Cartoon Universe
+            </div>
             <h1 class="glow-text">Welcome to CartoonVerse AI</h1>
             <p>Explore Cartoon Universes with AI-Powered Search</p>
             <div class="hero-buttons">
-                <a href="#ai-search" class="btn btn-primary">Search Videos</a>
-                <a href="#features" class="btn btn-secondary">Explore Universe</a>
+                <a href="#ai-search" class="btn btn-primary">🔍 Search Videos</a>
+                <a href="#features" class="btn btn-secondary">🚀 Explore Universe</a>
+            </div>
+            <div class="hero-tags">
+                <span class="hero-tag">⚡ Ben 10</span>
+                <span class="hero-tag">🎮 Pokémon</span>
+                <span class="hero-tag">🍃 Naruto</span>
+                <span class="hero-tag">📱 Doraemon</span>
             </div>
         </div>
     </section>
@@ -50,29 +59,85 @@
         </div>
     </section>
 
+    <section id="about" class="about">
+        <div class="container about-container">
+            <div class="about-image-wrapper">
+                <div class="box-glow hover-card-3d image-container">
+                    <img src="/assets/about.jpg" alt="About CartoonVerse AI">
+                    <div class="floating-badge">
+                        ✨ Next-Gen AI
+                    </div>
+                </div>
+            </div>
+            <div class="about-content">
+                <div class="about-header">
+                    <span class="sub-heading">About CartoonVerse</span>
+                    <h2 class="main-heading">Your Ultimate <span class="text-gradient">Cartoon Companion</span></h2>
+                </div>
+                
+                <p class="about-description">CartoonVerse AI is a next-generation platform that brings all your favorite cartoon universes together in one seamless experience. Powered by advanced AI, our system understands exactly what you're looking for.</p>
+                <p class="about-description">Whether you want to re-watch classic Ben 10 episodes, discover intense Naruto battles, or explore the magical gadgets of Doraemon, we've got you covered.</p>
+                
+                <div class="about-features">
+                    <div class="about-feature-item box-glow hover-card-3d">
+                        <div class="icon">✨</div>
+                        <div>
+                            <h4>Intelligent Search</h4>
+                            <p>Find exactly what you want.</p>
+                        </div>
+                    </div>
+                    <div class="about-feature-item box-glow hover-card-3d">
+                        <div class="icon">🚀</div>
+                        <div>
+                            <h4>Curated Picks</h4>
+                            <p>Daily updated universe.</p>
+                        </div>
+                    </div>
+                    <div class="about-feature-item box-glow hover-card-3d">
+                        <div class="icon">🤖</div>
+                        <div>
+                            <h4>AI Chatbot</h4>
+                            <p>Your personal cartoon guide.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <section id="features" class="features">
         <div class="container">
             <h2 class="section-title">Features</h2>
             <div class="grid">
                 <div class="feature-card box-glow">
+                    <div class="feature-icon">💬</div>
                     <h3>AI Cartoon Search</h3>
                     <p>Conversational search to find exactly what you're looking for.</p>
                 </div>
                 <div class="feature-card box-glow">
+                    <div class="feature-icon">⚡</div>
                     <h3>Anime & Superhero Videos</h3>
                     <p>Curated content from the best action-packed universes.</p>
                 </div>
                 <div class="feature-card box-glow">
+                    <div class="feature-icon">🎯</div>
                     <h3>Smart Recommendations</h3>
-                    <p>Get suggestions based on your search patterns and favorite genres.</p>
+                    <p>Suggestions based on your search patterns and favorite genres.</p>
                 </div>
                 <div class="feature-card box-glow">
+                    <div class="feature-icon">▶️</div>
                     <h3>YouTube Integration</h3>
-                    <p>Seamlessly watch YouTube videos without leaving the platform.</p>
+                    <p>Watch YouTube videos without leaving the platform.</p>
                 </div>
                 <div class="feature-card box-glow">
+                    <div class="feature-icon">🔥</div>
                     <h3>Trending Universes</h3>
                     <p>Stay updated with the most popular cartoon content globally.</p>
+                </div>
+                <div class="feature-card box-glow special-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3>Powered by AI</h3>
+                    <p>Claude-level intelligence brings your cartoon world to life.</p>
                 </div>
             </div>
         </div>
@@ -82,15 +147,27 @@
         <div class="container">
             <h2 class="section-title">AI Chatbot Search</h2>
             <div class="chat-container box-glow">
+                <div class="chat-header">
+                    <div class="chat-header-avatar">AI</div>
+                    <div class="chat-header-info">
+                        <h4>CartoonVerse AI</h4>
+                        <p><span class="online-dot"></span> Online — ready to search</p>
+                    </div>
+                </div>
                 <div class="chat-history" id="chatHistory">
                     <div class="message ai-message">
-                        <div class="avatar">AI</div>
-                        <div class="text">Hello! I am CartoonVerse AI. Try searching for "Ben 10 universe", "Pokemon battles", "Doraemon gadgets", or "Naruto fights"!</div>
+                        <div class="text">👋 Hello! I am CartoonVerse AI. Try searching for "Ben 10 universe", "Pokemon battles", "Doraemon gadgets", or "Naruto fights"!</div>
+                    </div>
+                    <div class="chat-suggestions">
+                        <button class="suggestion-btn">Ben 10 videos</button>
+                        <button class="suggestion-btn">Pokemon battle videos</button>
+                        <button class="suggestion-btn">Doraemon gadget videos</button>
+                        <button class="suggestion-btn">Naruto fight videos</button>
                     </div>
                 </div>
                 <div class="chat-input-area">
-                    <input type="text" id="searchInput" placeholder="Ask AI for cartoon videos..." autocomplete="off">
-                    <button id="searchBtn" class="btn btn-primary">Send</button>
+                    <input type="text" id="searchInput" placeholder="Search cartoon universe..." autocomplete="off">
+                    <button id="searchBtn" class="btn-send">Send ►</button>
                 </div>
             </div>
             
@@ -110,13 +187,24 @@
     </section>
 
     <footer class="footer">
-        <div class="container">
-            <div class="social-icons">
-                <a href="#">up</a>
+        <div class="container footer-content">
+            <div class="logo">
+                <img src="/assets/chip.png" alt="AI Icon" class="nav-icon">
+                CartoonVerse<span>AI</span>
             </div>
             <p>&copy; 2026 CartoonVerse AI. All rights reserved.</p>
         </div>
     </footer>
+
+    <!-- Video Modal -->
+    <div id="videoModal" class="modal hidden">
+        <div class="modal-content box-glow">
+            <span id="closeModal" class="close-btn">&times;</span>
+            <div class="modal-video-wrapper">
+                <iframe id="modalIframe" src="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
 
     <script type="module" src="js/script.js"></script>
 </body>
